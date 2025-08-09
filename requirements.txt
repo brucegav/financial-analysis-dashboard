@@ -1,0 +1,25 @@
+# Core dependencies for Financial Analysis Dashboard
+pandas==2.1.4
+numpy==1.24.3
+
+# Visualization and web framework
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.17.0
+streamlit==1.28.2
+
+# Analysis and computation
+scipy==1.11.4
+scikit-learn==1.3.2
+
+# Optional dependencies for enhanced features
+networkx==3.2.1  # For correlation network visualization
+
+# Development and testing (optional)
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
+
+# Logging and utilities
+python-dateutil==2.8.2
+pytz==2023.3
